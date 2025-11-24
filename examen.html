@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+    <h1>Eliminar Producto</h1>
+    
+    <div id="item-159">
+        Producto: Laptop (ID: 159)
+        <button onclick="del(159)">Eliminar</button>
+    </div>
+
+    <p id="msg"></p>
+
+    <script>
+        function del(id) {
+            const item = document.getElementById(`item-${id}`);
+            const msg = document.getElementById('msg');
+
+            if (item) {
+                item.remove();
+                msg.textContent = `Item ${id} eliminado.`;
+            } else {
+                msg.textContent = `Error: Item ${id} no encontrado.`;
+            }
+        }
+    </script>
+
+</body>
+</html>
