@@ -24,7 +24,11 @@
     <p>En cambio el método GET envía datos "ocultos" en el cuerpo de la solicitud HTTP y no en la URL, por lo que es mas seguro y adecuado para enviar información sensible o extensa
     como contraseñas o datos personales.
     </p>
-=======
+    <h1>Update (Actualizar)<h1>
+
+    <p>La operación Update en un CRUD se utiliza para modificar información que ya existe en un sistema o una base de datos, es decir cuando un usuario edita su perfil, cambia una contraseña, corrige un dato o actualiza algo. Esta operación normalmente requiere identificar primero el registro que se quiere modificar, ya sea por un ID u otro dato único, y luego reemplazar o ajustar la información almacenada. La actualización debe realizarse de forma segura, validando que los datos nuevos sean correctos y que el usuario tenga permisos para cambiar esa información.</p>
+
+
     <h1>CREATE (Crear) </h1>
     <p>La operación Create (Crear) en CRUD significa añadir nuevos datos o registros a un sistema o <br>
 base de datos. Por ejemplo, al crear un usuario nuevo, se ingresa información como nombre, <br>
@@ -42,6 +46,7 @@ operación Read es esencial para mostrar información en aplicaciones y para que
 puedan acceder a los datos sin alterar su contenido.</p>
 <p>Ambas operaciones son básicas y complementarias dentro de CRUD, formando la base para <br>
 crear y visualizar la información en un sistema o aplicación de manera estructurada y controlada.</p>
+
 >>>>>>> 29ade2c4a35c46da5b3e341ec6220ff90deaa61a
 </body>
 </html>
