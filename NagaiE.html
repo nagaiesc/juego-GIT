@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            font-size: 50px;
+        }
+        h2{
+            font-size: 35px;
+            color: red;
+        }
+        p{
+            font-size: 25px;
+        }
+    </style>
+</head>
+<body>
+        <center><h1>RESUMEN JAVA</h1></center>
+    <h2>SINTAXIS DE JAVA</h2>
+    <p>La sintaxis de Java es un elemento básico del lenguaje, todas las reglas principales, comandos, construcciones para escribir programas que el compilador y la computadora "entienden". Cada lenguaje de programación tiene su sintaxis, así como el lenguaje humano. Cada objeto tiene un conjunto único de variables de instancia. El estado del objeto generalmente se genera mediante los valores asignados a estas variables de instancia. Por ejemplo, el nombre o la edad del gato podría ser una variable </p>
+    <p><strong>SINTAXIS GENERAL:</strong><br>
+    class HelloJava { <br>
+        public static void main(String[] args) {<br>
+            System.out.println("Hello, Java!");
+         } <br>
+} <br></p> 
+    <p><strong>EXPLICACIÓN:</strong></p>
+<p> Cada programa en Java es una clase o más a menudo muchas clases. La línea <strong>class HelloJava</strong> significa que aquí creamos una nueva clase y su nombre es HelloJava. La clase es una especie de plantilla o modelo, describe el comportamiento y los estados de los objetos de la clase.Un par de llaves {} denota un bloque, un grupo de declaraciones de programación que se trata como una sola unidad. Donde { significa el comienzo de la unidad y }su final Los bloques se pueden anidar unos dentro de otros o pueden ser secuenciales.</p>
+<p>En la línea <strong>public static void main(String[] args)</strong> .Aquí está el comienzo del método principal. Un método es un comportamiento, o la secuencia de comandos que le permite realizar una operación en un programa. Por ejemplo, multiplique 2 números o imprima una cadena. En otras palabras, un método es una función. En algunos otros lenguajes de programación, los métodos a menudo se denominan "funciones". Los métodos, al igual que todos los elementos de un programa Java, se encuentran dentro de una clase. Cada clase puede tener uno, muchos o ningún método. 
+    <br><strong>public</strong> es un modificador de acceso. Se puede acceder a una variable, método o clase marcada con el modificador público desde cualquier parte del programa. Hay cuatro de ellos en Java: público, privado, protegido y predeterminado <strong>(vacío)</strong>.
+<br> Para el primer paso, es mejor hacer públicos todos sus métodos. vacíoes el tipo de retorno del método. Vacío significa que no devuelve ningún valor, <strong>main</strong> representa el punto de partida del programa. Este es el nombre del método. <strong>String[]</strong> args es un argumento de método <strong>principal</strong> . Por ahora, es suficiente saber que casi todos los programas de Java tienen el método principal , inician el programa y lo declaran como <strong>public static void main(String[] args</strong>) Los métodos  estáticos son los que funcionan con la clase. Los métodos que usan la palabra clave <strong>static</strong> en su declaración solo pueden funcionar directamente con variables locales y estáticas. </p>
+    <h2>ESTRUCTURAS REPETITIVAS</h2>
+    <p>Una estructura de repetición o bucle nos permite ejecutar un numero de veces determinado una serie de instrucciones. La mayor utilidad es evitar la repetición de lineas de código iguales. Para salir del bucle, se indica una condición, si esa condición no se cumple se sale del bucle. <br>
+    Las estructuras de repetición son:</p>
+    <p><strong>WHILE:</strong>indicamos una condición que se ejecutara hasta que la condición sea falsa, es importante que la variable que este en la condición, varíe para que no se produzca un bucle infinito. Su sintaxis es: <br>
+      while (condicion){<br>
+         instrucciones <br>
+      }</p>
+    <p><strong>FOR:</strong>este tipo de bucle, es como el anterior pero ademas de la condición, incluye una inicialización de una variable y un incremento o decremento de esa variable, en principio, no es necesario que incluya las 3 partes, se pueden inicializar o incrementar varias varias separadas por comas. Cada parte se separa con un ; . NOTA: cuando salimos del bucle, la variable inicializada no existe. Su sintaxis: <br>
+      for(inicializacion;condicion;incremento){ <br>
+         instrucciones <br>
+      }</p>
+    <p><strong>DO-WHILE:</strong>esta estructura repetitiva, tiene algo especial y es que como mínimo las instrucciones dentro de la estructura repetitiva al menos una vez, mientras que el while sus instrucciones pueden ejecutarse 0 o N veces. Se sale del bucle cuando la condición del while no se cumple, si esto pasa empieza desde el do. Se utiliza para la validación de datos. Su sintaxis es: <br>
+     do{ <br>
+        intrucciones <br>
+     }while(condicion);</p>
+    <h2>POO (Atributos y métodos)</h2>
+    <p>La Programación Orientada a Objetos (POO) es un paradigma de programación, es decir, un modelo o un estilo de programación que nos da unas guías sobre cómo trabajar con él. Se basa en el concepto de clases y objetos. Este tipo de programación se utiliza para estructurar un programa de software en piezas simples y reutilizables de planos de código (clases) para crear instancias individuales de objetos. </p>
+    <p><strong>ATRIBUTOS:</strong> Son variables que almacenan datos y representan las características de un objeto. Se declaran dentro de una clase, pero fuera de cualquier método. En una clase Coche, los atributos podrían ser String modelo, String color, double velocidadActual, int cantidadCombustible.  Se pueden usar modificadores de acceso como private o public para controlar su visibilidad y encapsular los datos. </p>
+    <p><strong>MÉTODOS:</strong> Son bloques de código que realizan una tarea específica y definen el comportamiento de un objeto.  Se definen como funciones dentro de una clase. n la clase Coche, los métodos podrían ser arrancar(), acelerar(double incremento), frenar(), o obtenerVelocidad(). Pueden modificar los atributos de un objeto, devolver un valor, o no devolver nada. Pueden recibir parámetros para realizar su acción (ej. acelerar(double incremento)). </p>
+    <h2>HERENCIA</h2>
+    <p>La herencia en Java es un concepto de la programación orientada a objetos que permite que una clase (la hija o subclase) herede propiedades y métodos de otra clase existente (la padre o superclase). Esto promueve la reutilización de código, hace que la estructura del programa sea más clara y facilita el mantenimiento. Se implementa usando la palabra clave extends y la clase hija puede reutilizar lo heredado, agregar sus propios miembros o modificar los métodos heredados. </p>
+    <p><strong>¿CÓMO FUNCIONA?</strong><br>
+    <strong>Palabra clave extends:</strong> Para que una clase herede de otra, se utiliza la palabra clave extends en la declaración de la clase hija, seguida del nombre de la clase padre. </p>
+    <p><strong>Ejemplo de sintaxis:</strong>class ClaseHija extends ClasePadre { ... }</p>
+</body>
+</html>
